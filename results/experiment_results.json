@@ -1,0 +1,1107 @@
+{
+  "book_stats": {
+    "alice_in_wonderland": {
+      "sentences": 950,
+      "tokens": 27344
+    },
+    "moby_dick": {
+      "sentences": 8453,
+      "tokens": 218501
+    },
+    "pride_and_prejudice": {
+      "sentences": 4604,
+      "tokens": 122126
+    },
+    "sherlock_holmes": {
+      "sentences": 4652,
+      "tokens": 105290
+    }
+  },
+  "split": {
+    "train_sentences": 15862,
+    "test_sentences": 2797
+  },
+  "full_store_stats": {
+    "vocab_size": 20003,
+    "total_tokens": 418113,
+    "unique_bigram_contexts": 20003,
+    "unique_bigrams": 172186,
+    "unique_trigram_contexts": 167199,
+    "unique_trigrams": 326455
+  },
+  "theoretical_sparsity": {
+    "vocab_size": 20003,
+    "possible_bigrams": 400120009,
+    "observed_bigrams": 172186,
+    "bigram_matrix_sparsity": 0.9995696641104495,
+    "possible_trigrams": 8003600540027,
+    "observed_trigrams": 326455,
+    "trigram_tensor_sparsity": 0.9999999592114825
+  },
+  "models_summary": {
+    "unigram_mle": {
+      "order": 1,
+      "smoothing_k": 0.0,
+      "backoff": false,
+      "total_predictions": 71010,
+      "top1_accuracy": 0.05538656527249683,
+      "top3_accuracy": 0.1118856499084636,
+      "perplexity": null,
+      "context_hit_rate": 1.0,
+      "ngram_hit_rate": 0.9779467680608365
+    },
+    "unigram_laplace": {
+      "order": 1,
+      "smoothing_k": 1.0,
+      "backoff": false,
+      "total_predictions": 71010,
+      "top1_accuracy": 0.05538656527249683,
+      "top3_accuracy": 0.1118856499084636,
+      "perplexity": 963.3802553243495,
+      "context_hit_rate": 1.0,
+      "ngram_hit_rate": 0.9779467680608365
+    },
+    "bigram_mle": {
+      "order": 2,
+      "smoothing_k": 0.0,
+      "backoff": false,
+      "total_predictions": 71010,
+      "top1_accuracy": 0.1219546542740459,
+      "top3_accuracy": 0.21899732432051824,
+      "perplexity": null,
+      "context_hit_rate": 0.9799324038867765,
+      "ngram_hit_rate": 0.6813124911984227
+    },
+    "bigram_add0.01": {
+      "order": 2,
+      "smoothing_k": 0.01,
+      "backoff": false,
+      "total_predictions": 71010,
+      "top1_accuracy": 0.1219546542740459,
+      "top3_accuracy": 0.21899732432051824,
+      "perplexity": 835.1153922414088,
+      "context_hit_rate": 0.9799324038867765,
+      "ngram_hit_rate": 0.6813124911984227
+    },
+    "bigram_laplace": {
+      "order": 2,
+      "smoothing_k": 1.0,
+      "backoff": false,
+      "total_predictions": 71010,
+      "top1_accuracy": 0.1219546542740459,
+      "top3_accuracy": 0.21899732432051824,
+      "perplexity": 2903.7179821078093,
+      "context_hit_rate": 0.9799324038867765,
+      "ngram_hit_rate": 0.6813124911984227
+    },
+    "trigram_mle": {
+      "order": 3,
+      "smoothing_k": 0.0,
+      "backoff": false,
+      "total_predictions": 71010,
+      "top1_accuracy": 0.09114209266300521,
+      "top3_accuracy": 0.14795099281791296,
+      "perplexity": null,
+      "context_hit_rate": 0.697521475848472,
+      "ngram_hit_rate": 0.2898183354457119
+    },
+    "trigram_add0.01": {
+      "order": 3,
+      "smoothing_k": 0.01,
+      "backoff": false,
+      "total_predictions": 71010,
+      "top1_accuracy": 0.09114209266300521,
+      "top3_accuracy": 0.14795099281791296,
+      "perplexity": 4660.312974916442,
+      "context_hit_rate": 0.697521475848472,
+      "ngram_hit_rate": 0.2898183354457119
+    },
+    "trigram_laplace": {
+      "order": 3,
+      "smoothing_k": 1.0,
+      "backoff": false,
+      "total_predictions": 71010,
+      "top1_accuracy": 0.09114209266300521,
+      "top3_accuracy": 0.14795099281791296,
+      "perplexity": 11384.609250224674,
+      "context_hit_rate": 0.697521475848472,
+      "ngram_hit_rate": 0.2898183354457119
+    },
+    "backoff_2_to_1": {
+      "order": 2,
+      "smoothing_k": 0.01,
+      "backoff": true,
+      "total_predictions": 71010,
+      "top1_accuracy": 0.12265878045345725,
+      "top3_accuracy": 0.2250809745106323,
+      "perplexity": 520.5126972912981,
+      "context_hit_rate": 0.9799324038867765,
+      "ngram_hit_rate": 0.6813124911984227
+    },
+    "backoff_3_to_2_to_1": {
+      "order": 3,
+      "smoothing_k": 0.01,
+      "backoff": true,
+      "total_predictions": 71010,
+      "top1_accuracy": 0.12981270243627657,
+      "top3_accuracy": 0.23355865371074497,
+      "perplexity": 613.8611034645011,
+      "context_hit_rate": 0.697521475848472,
+      "ngram_hit_rate": 0.2898183354457119
+    }
+  },
+  "smoothing_sweep": [
+    {
+      "k": 0.0,
+      "order_1": {
+        "top3_accuracy": 0.1118856499084636,
+        "perplexity": null
+      },
+      "order_2": {
+        "top3_accuracy": 0.21899732432051824,
+        "perplexity": null
+      },
+      "order_3": {
+        "top3_accuracy": 0.14795099281791296,
+        "perplexity": null
+      },
+      "backoff_3": {
+        "top3_accuracy": 0.23355865371074497,
+        "perplexity": 486.5522842602068
+      }
+    },
+    {
+      "k": 0.001,
+      "order_1": {
+        "top3_accuracy": 0.1118856499084636,
+        "perplexity": 1108.174497830042
+      },
+      "order_2": {
+        "top3_accuracy": 0.21899732432051824,
+        "perplexity": 959.0335579023874
+      },
+      "order_3": {
+        "top3_accuracy": 0.14795099281791296,
+        "perplexity": 4297.104056440601
+      },
+      "backoff_3": {
+        "top3_accuracy": 0.23355865371074497,
+        "perplexity": 486.5522842602068
+      }
+    },
+    {
+      "k": 0.005,
+      "order_1": {
+        "top3_accuracy": 0.1118856499084636,
+        "perplexity": 1069.5584921510397
+      },
+      "order_2": {
+        "top3_accuracy": 0.21899732432051824,
+        "perplexity": 831.8078724606692
+      },
+      "order_3": {
+        "top3_accuracy": 0.14795099281791296,
+        "perplexity": 4354.397344968842
+      },
+      "backoff_3": {
+        "top3_accuracy": 0.23355865371074497,
+        "perplexity": 557.4252843012846
+      }
+    },
+    {
+      "k": 0.01,
+      "order_1": {
+        "top3_accuracy": 0.1118856499084636,
+        "perplexity": 1053.3670056027938
+      },
+      "order_2": {
+        "top3_accuracy": 0.21899732432051824,
+        "perplexity": 835.1153922414088
+      },
+      "order_3": {
+        "top3_accuracy": 0.14795099281791296,
+        "perplexity": 4660.312974916442
+      },
+      "backoff_3": {
+        "top3_accuracy": 0.23355865371074497,
+        "perplexity": 613.8611034645011
+      }
+    },
+    {
+      "k": 0.05,
+      "order_1": {
+        "top3_accuracy": 0.1118856499084636,
+        "perplexity": 1016.9115368350368
+      },
+      "order_2": {
+        "top3_accuracy": 0.21899732432051824,
+        "perplexity": 1010.6725889083019
+      },
+      "order_3": {
+        "top3_accuracy": 0.14795099281791296,
+        "perplexity": 6057.397886525292
+      },
+      "backoff_3": {
+        "top3_accuracy": 0.23355865371074497,
+        "perplexity": 829.1900354232826
+      }
+    },
+    {
+      "k": 0.1,
+      "order_1": {
+        "top3_accuracy": 0.1118856499084636,
+        "perplexity": 1001.8644868248705
+      },
+      "order_2": {
+        "top3_accuracy": 0.21899732432051824,
+        "perplexity": 1195.6890922772234
+      },
+      "order_3": {
+        "top3_accuracy": 0.14795099281791296,
+        "perplexity": 6981.934725503606
+      },
+      "backoff_3": {
+        "top3_accuracy": 0.23355865371074497,
+        "perplexity": 970.2991651859218
+      }
+    },
+    {
+      "k": 0.5,
+      "order_1": {
+        "top3_accuracy": 0.1118856499084636,
+        "perplexity": 971.0503675823077
+      },
+      "order_2": {
+        "top3_accuracy": 0.21899732432051824,
+        "perplexity": 2135.3836510595743
+      },
+      "order_3": {
+        "top3_accuracy": 0.14795099281791296,
+        "perplexity": 9887.302449643896
+      },
+      "backoff_3": {
+        "top3_accuracy": 0.23355865371074497,
+        "perplexity": 1454.3368315003681
+      }
+    },
+    {
+      "k": 1.0,
+      "order_1": {
+        "top3_accuracy": 0.1118856499084636,
+        "perplexity": 963.3802553243495
+      },
+      "order_2": {
+        "top3_accuracy": 0.21899732432051824,
+        "perplexity": 2903.7179821078093
+      },
+      "order_3": {
+        "top3_accuracy": 0.14795099281791296,
+        "perplexity": 11384.609250224674
+      },
+      "backoff_3": {
+        "top3_accuracy": 0.23355865371074497,
+        "perplexity": 1738.2525144286406
+      }
+    }
+  ],
+  "learning_curve": [
+    {
+      "fraction": 0.05,
+      "train_sentences": 793,
+      "stats": {
+        "vocab_size": 4297,
+        "total_tokens": 20673,
+        "unique_bigram_contexts": 4297,
+        "unique_bigrams": 15025,
+        "unique_trigram_contexts": 14442,
+        "unique_trigrams": 19390
+      },
+      "unigram": {
+        "order": 1,
+        "smoothing_k": 0.01,
+        "backoff": false,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.05538656527249683,
+        "top3_accuracy": 0.1118856499084636,
+        "perplexity": 1436.5216666347937,
+        "context_hit_rate": 1.0,
+        "ngram_hit_rate": 0.8630052105337277
+      },
+      "bigram": {
+        "order": 2,
+        "smoothing_k": 0.01,
+        "backoff": false,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.08583298127024362,
+        "top3_accuracy": 0.15126038586114632,
+        "perplexity": 1354.5397878727565,
+        "context_hit_rate": 0.8736234333192509,
+        "ngram_hit_rate": 0.3703985354175468
+      },
+      "trigram": {
+        "order": 3,
+        "smoothing_k": 0.01,
+        "backoff": false,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.029897197577805942,
+        "top3_accuracy": 0.04790874524714829,
+        "perplexity": 3073.633585872867,
+        "context_hit_rate": 0.39954935924517676,
+        "ngram_hit_rate": 0.08998732572877059
+      },
+      "backoff": {
+        "order": 3,
+        "smoothing_k": 0.01,
+        "backoff": true,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.08401633572736235,
+        "top3_accuracy": 0.17400366145613294,
+        "perplexity": 715.0421225895208,
+        "context_hit_rate": 0.39954935924517676,
+        "ngram_hit_rate": 0.08998732572877059
+      }
+    },
+    {
+      "fraction": 0.1,
+      "train_sentences": 1586,
+      "stats": {
+        "vocab_size": 6490,
+        "total_tokens": 41441,
+        "unique_bigram_contexts": 6490,
+        "unique_bigrams": 27301,
+        "unique_trigram_contexts": 26259,
+        "unique_trigrams": 37878
+      },
+      "unigram": {
+        "order": 1,
+        "smoothing_k": 0.01,
+        "backoff": false,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.05538656527249683,
+        "top3_accuracy": 0.1118856499084636,
+        "perplexity": 1288.4793862236015,
+        "context_hit_rate": 1.0,
+        "ngram_hit_rate": 0.9059709900014082
+      },
+      "bigram": {
+        "order": 2,
+        "smoothing_k": 0.01,
+        "backoff": false,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.0967187720039431,
+        "top3_accuracy": 0.1699760597099,
+        "perplexity": 1312.2005968574072,
+        "context_hit_rate": 0.9133924799324039,
+        "ngram_hit_rate": 0.44616251232220816
+      },
+      "trigram": {
+        "order": 3,
+        "smoothing_k": 0.01,
+        "backoff": false,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.040923813547387694,
+        "top3_accuracy": 0.06597662301084355,
+        "perplexity": 3927.2721677653017,
+        "context_hit_rate": 0.47208843824813407,
+        "ngram_hit_rate": 0.12236304745810449
+      },
+      "backoff": {
+        "order": 3,
+        "smoothing_k": 0.01,
+        "backoff": true,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.09428249542317983,
+        "top3_accuracy": 0.18567807351077312,
+        "perplexity": 713.1356848785694,
+        "context_hit_rate": 0.47208843824813407,
+        "ngram_hit_rate": 0.12236304745810449
+      }
+    },
+    {
+      "fraction": 0.25,
+      "train_sentences": 3965,
+      "stats": {
+        "vocab_size": 10708,
+        "total_tokens": 105362,
+        "unique_bigram_contexts": 10708,
+        "unique_bigrams": 58706,
+        "unique_trigram_contexts": 56689,
+        "unique_trigrams": 91756
+      },
+      "unigram": {
+        "order": 1,
+        "smoothing_k": 0.01,
+        "backoff": false,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.05538656527249683,
+        "top3_accuracy": 0.1118856499084636,
+        "perplexity": 1167.1157433459286,
+        "context_hit_rate": 1.0,
+        "ngram_hit_rate": 0.944233206590621
+      },
+      "bigram": {
+        "order": 2,
+        "smoothing_k": 0.01,
+        "backoff": false,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.10813969863399521,
+        "top3_accuracy": 0.1919729615547106,
+        "perplexity": 1151.5378957283042,
+        "context_hit_rate": 0.9485565413322067,
+        "ngram_hit_rate": 0.5455147162371496
+      },
+      "trigram": {
+        "order": 3,
+        "smoothing_k": 0.01,
+        "backoff": false,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.05948457963667089,
+        "top3_accuracy": 0.09716941275876637,
+        "perplexity": 4736.3163357366875,
+        "context_hit_rate": 0.5673848753696662,
+        "ngram_hit_rate": 0.1795662582734826
+      },
+      "backoff": {
+        "order": 3,
+        "smoothing_k": 0.01,
+        "backoff": true,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.10671736375158429,
+        "top3_accuracy": 0.2044219124067033,
+        "perplexity": 691.730913729845,
+        "context_hit_rate": 0.5673848753696662,
+        "ngram_hit_rate": 0.1795662582734826
+      }
+    },
+    {
+      "fraction": 0.5,
+      "train_sentences": 7931,
+      "stats": {
+        "vocab_size": 14875,
+        "total_tokens": 210079,
+        "unique_bigram_contexts": 14875,
+        "unique_bigrams": 101565,
+        "unique_trigram_contexts": 98370,
+        "unique_trigrams": 174255
+      },
+      "unigram": {
+        "order": 1,
+        "smoothing_k": 0.01,
+        "backoff": false,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.05538656527249683,
+        "top3_accuracy": 0.1118856499084636,
+        "perplexity": 1099.7549893000198,
+        "context_hit_rate": 1.0,
+        "ngram_hit_rate": 0.9642303900859034
+      },
+      "bigram": {
+        "order": 2,
+        "smoothing_k": 0.01,
+        "backoff": false,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.11585692156034362,
+        "top3_accuracy": 0.2067314462751725,
+        "perplexity": 996.0634662988343,
+        "context_hit_rate": 0.9671032248979017,
+        "ngram_hit_rate": 0.6153077031404027
+      },
+      "trigram": {
+        "order": 3,
+        "smoothing_k": 0.01,
+        "backoff": false,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.07431347697507393,
+        "top3_accuracy": 0.12230671736375158,
+        "perplexity": 4905.520167244001,
+        "context_hit_rate": 0.6342064497958034,
+        "ngram_hit_rate": 0.2311787072243346
+      },
+      "backoff": {
+        "order": 3,
+        "smoothing_k": 0.01,
+        "backoff": true,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.11696944092381355,
+        "top3_accuracy": 0.21870159132516548,
+        "perplexity": 659.598780882535,
+        "context_hit_rate": 0.6342064497958034,
+        "ngram_hit_rate": 0.2311787072243346
+      }
+    },
+    {
+      "fraction": 0.75,
+      "train_sentences": 11896,
+      "stats": {
+        "vocab_size": 17808,
+        "total_tokens": 313251,
+        "unique_bigram_contexts": 17808,
+        "unique_bigrams": 138559,
+        "unique_trigram_contexts": 134387,
+        "unique_trigrams": 251522
+      },
+      "unigram": {
+        "order": 1,
+        "smoothing_k": 0.01,
+        "backoff": false,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.05538656527249683,
+        "top3_accuracy": 0.1118856499084636,
+        "perplexity": 1068.0844436164764,
+        "context_hit_rate": 1.0,
+        "ngram_hit_rate": 0.9734121954654275
+      },
+      "bigram": {
+        "order": 2,
+        "smoothing_k": 0.01,
+        "backoff": false,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.12001126601887058,
+        "top3_accuracy": 0.21487114490916773,
+        "perplexity": 902.4518857167845,
+        "context_hit_rate": 0.9756794817631319,
+        "ngram_hit_rate": 0.6544571187156738
+      },
+      "trigram": {
+        "order": 3,
+        "smoothing_k": 0.01,
+        "backoff": false,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.08488945218983242,
+        "top3_accuracy": 0.13600901281509648,
+        "perplexity": 4835.0765833220685,
+        "context_hit_rate": 0.671834952823546,
+        "ngram_hit_rate": 0.26410364737360936
+      },
+      "backoff": {
+        "order": 3,
+        "smoothing_k": 0.01,
+        "backoff": true,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.125869595831573,
+        "top3_accuracy": 0.22713702295451346,
+        "perplexity": 633.5580016710477,
+        "context_hit_rate": 0.671834952823546,
+        "ngram_hit_rate": 0.26410364737360936
+      }
+    },
+    {
+      "fraction": 1.0,
+      "train_sentences": 15862,
+      "stats": {
+        "vocab_size": 20003,
+        "total_tokens": 418113,
+        "unique_bigram_contexts": 20003,
+        "unique_bigrams": 172186,
+        "unique_trigram_contexts": 167199,
+        "unique_trigrams": 326455
+      },
+      "unigram": {
+        "order": 1,
+        "smoothing_k": 0.01,
+        "backoff": false,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.05538656527249683,
+        "top3_accuracy": 0.1118856499084636,
+        "perplexity": 1053.3670056027938,
+        "context_hit_rate": 1.0,
+        "ngram_hit_rate": 0.9779467680608365
+      },
+      "bigram": {
+        "order": 2,
+        "smoothing_k": 0.01,
+        "backoff": false,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.1219546542740459,
+        "top3_accuracy": 0.21899732432051824,
+        "perplexity": 835.1153922414088,
+        "context_hit_rate": 0.9799324038867765,
+        "ngram_hit_rate": 0.6813124911984227
+      },
+      "trigram": {
+        "order": 3,
+        "smoothing_k": 0.01,
+        "backoff": false,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.09114209266300521,
+        "top3_accuracy": 0.14795099281791296,
+        "perplexity": 4660.312974916442,
+        "context_hit_rate": 0.697521475848472,
+        "ngram_hit_rate": 0.2898183354457119
+      },
+      "backoff": {
+        "order": 3,
+        "smoothing_k": 0.01,
+        "backoff": true,
+        "total_predictions": 71010,
+        "top1_accuracy": 0.12981270243627657,
+        "top3_accuracy": 0.23355865371074497,
+        "perplexity": 613.8611034645011,
+        "context_hit_rate": 0.697521475848472,
+        "ngram_hit_rate": 0.2898183354457119
+      }
+    }
+  ],
+  "transition_matrix": {
+    "labels": [
+      "the",
+      "and",
+      "of",
+      "to",
+      "a",
+      "in",
+      "i",
+      "that",
+      "it",
+      "was",
+      "his",
+      "he",
+      "<other>"
+    ],
+    "matrix": [
+      [
+        4.502273648192337e-05,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.502273648192337e-05,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.9999099545270361
+      ],
+      [
+        0.05858092753135258,
+        0.00016833599865331202,
+        0.00547091995623264,
+        0.008753471929972225,
+        0.019863647841090817,
+        0.013551047891591617,
+        0.031562999747496004,
+        0.017086103863311167,
+        0.007911791936705664,
+        0.008080127935358977,
+        0.011531015907751872,
+        0.012793535897651713,
+        0.8046460735628314
+      ],
+      [
+        0.23568994144892075,
+        0.0004369483527047103,
+        8.738967054094207e-05,
+        0.00034955868216376827,
+        0.047277811762649655,
+        0.0005243380232456523,
+        0.00017477934108188413,
+        0.01441929563925544,
+        0.019750065542252906,
+        8.738967054094207e-05,
+        0.05479332342917067,
+        0.0,
+        0.6264091584374727
+      ],
+      [
+        0.11214775323686214,
+        0.0028560548362528563,
+        0.0,
+        0.0002856054836252856,
+        0.017802741812642804,
+        9.52018278750952e-05,
+        0.0002856054836252856,
+        0.005807311500380807,
+        0.009329779131759329,
+        9.52018278750952e-05,
+        0.024371667936024372,
+        0.0001904036557501904,
+        0.8267326732673268
+      ],
+      [
+        0.0,
+        0.00011904761904761905,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.00011904761904761905,
+        0.00011904761904761905,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.9996428571428572
+      ],
+      [
+        0.264229991331985,
+        0.0027448714244438024,
+        0.0,
+        0.0013002022536839064,
+        0.07526726379659059,
+        0.0005778676683039584,
+        0.0005778676683039584,
+        0.021236636810170472,
+        0.010401618029471251,
+        0.0,
+        0.05720889916209188,
+        0.0010112684195319273,
+        0.5654435134354232
+      ],
+      [
+        0.0010736196319018406,
+        0.001687116564417178,
+        0.0,
+        0.002607361963190184,
+        0.00030674846625766873,
+        0.00030674846625766873,
+        0.0015337423312883436,
+        0.0009202453987730061,
+        0.00030674846625766873,
+        0.043098159509202455,
+        0.0,
+        0.00046012269938650307,
+        0.9476993865030675
+      ],
+      [
+        0.06727082607180203,
+        0.0012199372603694668,
+        0.009933774834437087,
+        0.004705472289996514,
+        0.010108051585918439,
+        0.016904844893691182,
+        0.07127919135587313,
+        0.0029627047751829907,
+        0.039909376089229696,
+        0.010456605088881143,
+        0.013593586615545486,
+        0.0658766120599512,
+        0.6857790170791216
+      ],
+      [
+        0.005365402405180388,
+        0.027937095282146163,
+        0.0024051803885291397,
+        0.020351526364477335,
+        0.0064754856614246065,
+        0.013691026827012025,
+        0.010175763182238668,
+        0.008140610545790935,
+        0.0029602220166512487,
+        0.13746530989824238,
+        0.0003700277520814061,
+        0.004625346901017576,
+        0.7600370027752081
+      ],
+      [
+        0.046903460837887066,
+        0.00273224043715847,
+        0.006147540983606557,
+        0.020719489981785064,
+        0.07240437158469945,
+        0.02163023679417122,
+        0.00273224043715847,
+        0.013205828779599272,
+        0.007285974499089253,
+        0.0,
+        0.005919854280510018,
+        0.003870673952641166,
+        0.7964480874316939
+      ],
+      [
+        0.0,
+        0.0006957328385899814,
+        0.0,
+        0.00023191094619666049,
+        0.0,
+        0.00023191094619666049,
+        0.00046382189239332097,
+        0.00023191094619666049,
+        0.0,
+        0.00023191094619666049,
+        0.0,
+        0.00046382189239332097,
+        0.9974489795918368
+      ],
+      [
+        0.0009777560498655585,
+        0.005377658274260572,
+        0.0002444390124663896,
+        0.0012221950623319481,
+        0.0007333170373991689,
+        0.0017110730872647274,
+        0.001955512099731117,
+        0.0034221461745294547,
+        0.0002444390124663896,
+        0.09386458078709362,
+        0.0,
+        0.0004888780249327792,
+        0.8897580053776583
+      ],
+      [
+        0.053122002903521294,
+        0.028415763202770544,
+        0.027368199505875206,
+        0.02512239514198315,
+        0.02009026268018454,
+        0.01655533312764731,
+        0.015593870556524194,
+        0.013723562768916536,
+        0.012927127355523507,
+        0.010504337344210775,
+        0.0103130015091614,
+        0.009784436264837496,
+        0.7564797076388441
+      ]
+    ],
+    "max_row_sum_error": 0.0
+  },
+  "sample_predictions": [
+    {
+      "context": [
+        "it",
+        "is",
+        "a"
+      ],
+      "predictions": [
+        {
+          "word": "very",
+          "score": 0.08503401360544217,
+          "source_order": 3
+        },
+        {
+          "word": "most",
+          "score": 0.034013605442176874,
+          "source_order": 3
+        },
+        {
+          "word": "little",
+          "score": 0.030612244897959183,
+          "source_order": 3
+        }
+      ]
+    },
+    {
+      "context": [
+        "mr",
+        "darcy"
+      ],
+      "predictions": [
+        {
+          "word": "is",
+          "score": 0.05581395348837209,
+          "source_order": 3
+        },
+        {
+          "word": "and",
+          "score": 0.05116279069767442,
+          "source_order": 3
+        },
+        {
+          "word": "had",
+          "score": 0.046511627906976744,
+          "source_order": 3
+        }
+      ]
+    },
+    {
+      "context": [
+        "sherlock",
+        "holmes"
+      ],
+      "predictions": [
+        {
+          "word": "had",
+          "score": 0.0875,
+          "source_order": 3
+        },
+        {
+          "word": "was",
+          "score": 0.075,
+          "source_order": 3
+        },
+        {
+          "word": "sat",
+          "score": 0.05,
+          "source_order": 3
+        }
+      ]
+    },
+    {
+      "context": [
+        "the",
+        "white",
+        "whale"
+      ],
+      "predictions": [
+        {
+          "word": "s",
+          "score": 0.10752688172043011,
+          "source_order": 3
+        },
+        {
+          "word": "had",
+          "score": 0.053763440860215055,
+          "source_order": 3
+        },
+        {
+          "word": "was",
+          "score": 0.053763440860215055,
+          "source_order": 3
+        }
+      ]
+    },
+    {
+      "context": [
+        "she",
+        "said"
+      ],
+      "predictions": [
+        {
+          "word": "to",
+          "score": 0.3137254901960784,
+          "source_order": 3
+        },
+        {
+          "word": "this",
+          "score": 0.09803921568627451,
+          "source_order": 3
+        },
+        {
+          "word": "as",
+          "score": 0.058823529411764705,
+          "source_order": 3
+        }
+      ]
+    },
+    {
+      "context": [
+        "quantum",
+        "toaster"
+      ],
+      "predictions": [
+        {
+          "word": "the",
+          "score": 0.008499520464563409,
+          "source_order": 1
+        },
+        {
+          "word": "and",
+          "score": 0.004546522112443288,
+          "source_order": 1
+        },
+        {
+          "word": "of",
+          "score": 0.0043789119209400335,
+          "source_order": 1
+        }
+      ]
+    }
+  ],
+  "generated_sentences": {
+    "bigram_samples": [
+      "the other and as it would have not have been the whale had made no doubt but i have been so",
+      "she could not yet as he would be the same thing for that i am sure she had not a whale",
+      "call me i have heard that he has a little time for a large sperm whale s the door i should have",
+      "it was as he s no doubt that she was the room she was a very likely to the whale s head"
+    ],
+    "trigram_backoff_samples": [
+      "it is a very curious to watch for a few minutes to behead a sperm whale s body but also from his cabin anon",
+      "mr holmes i have been able to give an air freighted demijohn",
+      "the great monster of the whale in this world that he is a little startled when she is not a few weeks after ahab",
+      "alice was not yet half waked from his hand a small brass box like a man s hands and his father had not been"
+    ]
+  },
+  "storage_benchmark": {
+    "Nested HashMap (dict)": {
+      "n_queries": 5000,
+      "mean_us": 261.84400310739875,
+      "median_us": 30.649825930595398,
+      "p95_us": 1418.2999730110168,
+      "p99_us": 3001.5003867447376,
+      "qps": 3819.067796598866,
+      "point_lookup_mean_us": 2.7979263104498386,
+      "point_lookup_median_us": 2.1997839212417603,
+      "point_lookup_qps": 357407.554396679,
+      "build_time_s": 1.7752183000557125,
+      "stats": {
+        "vocab_size": 20003,
+        "total_tokens": 418113,
+        "unique_bigram_contexts": 20003,
+        "unique_bigrams": 172186,
+        "unique_trigram_contexts": 167199,
+        "unique_trigrams": 326455
+      }
+    },
+    "Prefix Trie": {
+      "n_queries": 5000,
+      "mean_us": 418.3481809683144,
+      "median_us": 47.00012505054474,
+      "p95_us": 2184.3002177774906,
+      "p99_us": 4761.400166898966,
+      "qps": 2390.3534077413374,
+      "point_lookup_mean_us": 2.677879948168993,
+      "point_lookup_median_us": 2.299901098012924,
+      "point_lookup_qps": 373429.73522160784,
+      "build_time_s": 2.985275700222701,
+      "stats": {
+        "vocab_size": 20003,
+        "total_tokens": 418113,
+        "unique_bigrams": 172186,
+        "unique_trigrams": 326455,
+        "trie_nodes": 518647
+      }
+    },
+    "SQLite (:memory:, indexed)": {
+      "n_queries": 5000,
+      "mean_us": 158.39247619733214,
+      "median_us": 131.49995356798172,
+      "p95_us": 342.9003991186619,
+      "p99_us": 527.8000608086586,
+      "qps": 6313.431193247822,
+      "point_lookup_mean_us": 28.1173394061625,
+      "point_lookup_median_us": 23.10005947947502,
+      "point_lookup_qps": 35565.24269792145,
+      "build_time_s": 6.3838098999112844,
+      "stats": {
+        "vocab_size": 20003,
+        "total_tokens": 418113,
+        "unique_bigrams": 172186,
+        "unique_trigrams": 326455
+      }
+    },
+    "SQLite (on-disk, indexed)": {
+      "n_queries": 5000,
+      "mean_us": 523.1640023179352,
+      "median_us": 325.1500893384218,
+      "p95_us": 1118.1998997926712,
+      "p99_us": 5125.999916344881,
+      "qps": 1911.4464977892035,
+      "point_lookup_mean_us": 291.88620187342167,
+      "point_lookup_median_us": 121.74993753433228,
+      "point_lookup_qps": 3425.9927107950666,
+      "build_time_s": 11.534568199887872,
+      "db_size_mb": 23.81640625,
+      "stats": {
+        "vocab_size": 20003,
+        "total_tokens": 418113,
+        "unique_bigrams": 172186,
+        "unique_trigrams": 326455
+      }
+    },
+    "SQLite (on-disk, NO index)": {
+      "n_queries": 200,
+      "mean_us": 2552.2739812731743,
+      "median_us": 1668.5500741004944,
+      "p95_us": 9287.799708545208,
+      "p99_us": 16766.699962317944,
+      "qps": 391.807465553193,
+      "point_lookup_mean_us": 456.87097823247313,
+      "point_lookup_median_us": 459.55018140375614,
+      "point_lookup_qps": 2188.801757268028,
+      "build_time_s": 11.389039700385183,
+      "db_size_mb": 16.69140625
+    }
+  }
+}
